@@ -43,17 +43,17 @@ app.post('/submit', async (req, res) => {
 
     // Email to user
     const userMail = {
-      from: `"AutoResponder" <${process.env.MY_EMAIL}>`,
+      from: `"AlwaysUp Bot" <${process.env.MY_EMAIL}>`,
       to: email,
-      subject: 'Thank you for your message!',
-      text: `Hi ${name},\n\nThanks for contacting us.\n\nSubject: ${subject}\nMessage: ${message}\n\nWe'll get back to you soon.\n\n– Team`,
+      subject: 'Thank you, Your site will be monitored!',
+      text: `Hi ${name},\n\nThanks for contacting us.\n\nSubject: ${subject}\nMessage: ${message}\n\nFrom now on your site will be monitored and will always be up.\n\n– Team`,
     };
 
     // Email to admin (yourself)
     const adminMail = {
       from: `"Form Bot" <${process.env.MY_EMAIL}>`,
       to: process.env.MY_EMAIL,
-      subject: '📝 New Form Submission',
+      subject: 'New URL Submission for monitoring',
       text: `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\nMessage: ${message}`,
     };
 
